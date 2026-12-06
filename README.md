@@ -35,10 +35,12 @@ Dispositivos/simulador (ESP32 + LoRa) → Broker MQTT (opcionalmente en paralelo
 ## Equipo
 | Nombre | Ciclo | Rol | GitHub |
 | --- | --- | --- | --- |
-| Daniel | DAW | - | @Danighoul9 |
-| Mirian | DAW | - | @Miriangrr |
-| Hugo | DAW | - | @Hugo2425 |
-| Mohamed | DAW | - | @Khddach |
+| Daniel | DAW | Jefe | @Danighoul9 |
+| Mirian | DAW | Frontend | @Miriangrr |
+| Hugo | DAW | Backend | @Hugo2425 |
+| Mohamed | DAW | Base de datos | @Khddach |
+
+* Esta parte puede estar sujeta a cambios y que x personas de este proyecto se ayuden entre si.
 
 ## Licencia
 MIT *(modelo híbrido Open Source para el código base + SaaS/servicios).*
