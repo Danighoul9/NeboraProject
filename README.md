@@ -32,7 +32,7 @@ Dispositivos/simulador (ESP32 + LoRa) → Broker MQTT (opcionalmente en paralelo
 </p>
 
 ## Prototipo
-*(Pendiente de añadir el enlace al prototipo de Figma).*
+[Ver prototipo en Figma](https://www.figma.com/design/iiaLAaTkqwluZpzQxq4H93/N%C3%A9bora-%C2%B7-Prototipo-de-monitorizaci%C3%B3n?node-id=0-1&p=f&t=fIxprS5srEyYfHKB-0)
 
 ## Equipo
 | Nombre | Ciclo | Rol | GitHub |
